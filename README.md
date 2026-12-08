@@ -1,14 +1,20 @@
-# Formula-1-Manager
-Python-based Formula 1 Manager game running in the terminal with algorithm-based race simulations, strategy, upgrades, and randomized fun! (Originally created in May 2024)
+# Formula DIY
 
 ## Features
 
-- Full simulation of the 2024 Formula One World Championship season.
-- 
+- Full simulation of the 2024 Formula One World Championship season
+- Managing your own Formula One team with your choice of the teams and drivers of the 2024 season
+- Qualifying and Race simulation results based on algorithms affected by team performance
+- Track difficulty changing the results of the simulations
+- Three levels of car strength (Overall, Drivability, Straightline Speed)
+- Wet weather races
+- Championship Standings + Points
+- Upgrade system, which can help with car performance and RNG
+- Race strategy (Aggressive, Setup Style, Pit Stops)
 
 ## How It Works
 
-Flashcard Guru operates through the terminal, with each input being run through various try-catch blocks in order to go through different menus. These menus include features like editing flashcards, which modifies flashcards through two classes, Database and Flashcard, allowing you to view, add, remove, and change flashcards without errors. Additionally, another menu is the game menu, which allows you to go to the Flashcard, Write, or Chain mode, each having its own configuration settings to construct the games, having to use HashSet, ArrayLists, and Collections in order to make it possible for the user. Even mercy requests are implemented, where incorrect answers can be turned into correct ones, given a user error.
+Formula DIY heavily utilizes biased and non-biased randomizers, where each choice – car performance, strategy, upgrades – directly affect how the randomizers receives its values. For example, going through the upgrade phase will increase one of three variables, whether that be drivability, straightline speed, or luck. The drivability stat increases the chances of a higher finish on lower-skill tracks, and the straightline speed stat increases the chances on higher-skill tracks. The luck stat increases the chances of DNFs. Now, more variables affect the finishing order, like team and driver overall skill, but at the end of the day, finishing order is decided through a generator that takes in all of these variables and takes "random" values from the biased list. The biased list is created by appending multiple duplicates of the same driver, where the number of duplicates is decided on all of the extra variables. One at a time, the program takes a random index of the drivers in that list and creates the finishing order. For all 24 qualifying sessions and 24 race sessions, this cycle is constantly repeated as the user makes their decisions on how to better their chances, or in other words, manipulate the algorithm in their favor.
 
 ## Tech Stack
 
@@ -34,7 +40,7 @@ python3 formulaOneManager.py
 ```
 
 ## Future Plans
-- [ ] Optimize randomization/simulation algorithm
+- [ ] Optimize randomization/simulation algorithm; the current algorithm creates a bit of an unnecessarily complex way of conducting its simulation
 - [ ] Adding a GUI
 - [ ] Mid-race strategy
 - [ ] Driver transfers
