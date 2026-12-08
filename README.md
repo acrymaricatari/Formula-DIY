@@ -54,4 +54,6 @@ python3 formulaOneManager.py
       
 ## Author
 
-Colin Sirait, https://github.com/acrymaricatari
+Colin Sirait
+https://github.com/acrymaricatari
+https://www.linkedin.com/in/colinsirait/
