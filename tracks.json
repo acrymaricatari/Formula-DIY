@@ -1,0 +1,148 @@
+{
+    "tracks": [{
+        "id": 1,
+        "country": "Bahrain",
+        "name": "Bahrain Grand Prix",
+        "skill": 7,
+        "laps": 57
+      },{
+        "id": 2,
+        "country": "Saudi Arabia",
+        "name": "Saudi Arabian Grand Prix",
+        "skill": 9,
+        "laps": 50
+      },{
+        "id": 3,
+        "country": "Australia",
+        "name": "Australian Grand Prix",
+        "skill": 8,
+        "laps": 58
+      },{
+        "id": 4,
+        "country": "Japan",
+        "name": "Japanese Grand Prix",
+        "skill": 9,
+        "laps": 53
+      },{
+        "id": 5,
+        "country": "China",
+        "name": "Chinese Grand Prix",
+        "skill": 6,
+        "laps": 56
+      },{
+        "id": 6,
+        "country": "United States",
+        "name": "Miami Grand Prix",
+        "skill": 7,
+        "laps": 57
+      },{
+        "id": 7,
+        "country": "Italy",
+        "name": "Emilia Romagna Grand Prix",
+        "skill": 9,
+        "laps": 63
+      },{
+        "id": 8,
+        "country": "Monaco",
+        "name": "Monaco Grand Prix",
+        "skill": 10,
+        "laps": 78
+      },{
+        "id": 9,
+        "country": "Canada",
+        "name": "Canadian Grand Prix",
+        "skill": 8,
+        "laps": 70
+      },{
+        "id": 10,
+        "country": "Spain",
+        "name": "Spanish Grand Prix",
+        "skill": 9,
+        "laps": 66
+      },{
+        "id": 11,
+        "country": "Austria",
+        "name": "Austrian Grand Prix",
+        "skill": 5,
+        "laps": 71
+      },{
+        "id": 12,
+        "country": "United Kingdom",
+        "name": "British Grand Prix",
+        "skill": 7,
+        "laps": 52
+      },{
+        "id": 13,
+        "country": "Hungary",
+        "name": "Hungarian Grand Prix",
+        "skill": 9,
+        "laps": 70
+      },{
+        "id": 14,
+        "country": "Belgium",
+        "name": "Belgian Grand Prix",
+        "skill": 7,
+        "laps": 44
+      },{
+        "id": 15,
+        "country": "Netherlands",
+        "name": "Dutch Grand Prix",
+        "skill": 8,
+        "laps": 72
+      },{
+        "id": 16,
+        "country": "Italy",
+        "name": "Italian Grand Prix",
+        "skill": 2,
+        "laps": 53
+      },{
+        "id": 17,
+        "country": "Azerbaijan",
+        "name": "Azerbaijan Grand Prix",
+        "skill": 5,
+        "laps": 51
+      },{
+        "id": 18,
+        "country": "Singapore",
+        "name": "Singapore Grand Prix",
+        "skill": 9,
+        "laps": 62
+      },{
+        "id": 19,
+        "country": "United States",
+        "name": "United States Grand Prix",
+        "skill": 6,
+        "laps": 56
+      },{
+        "id": 20,
+        "country": "Mexico",
+        "name": "Mexican Grand Prix",
+        "skill": 3,
+        "laps": 71
+      },{
+        "id": 21,
+        "country": "Brazil",
+        "name": "Brazilian Grand Prix",
+        "skill": 8,
+        "laps": 71
+      },{
+        "id": 22,
+        "country": "United States",
+        "name": "Las Vegas Grand Prix",
+        "skill": 7,
+        "laps": 50
+      },{
+        "id": 23,
+        "country": "Qatar",
+        "name": "Qatar Grand Prix",
+        "skill": 9,
+        "laps": 57
+      },{
+        "id": 24,
+        "country": "United Arab Emirates",
+        "name": "Abu Dhabi Grand Prix",
+        "skill": 5,
+        "laps": 58
+      }
+    ]
+}

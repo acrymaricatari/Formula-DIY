@@ -1,0 +1,94 @@
+{
+  "teams": [{
+    "id": 1,
+    "status": "top",
+    "name": "Red Bull",
+    "drivers": [
+      "Max Verstappen",
+      "Sergio Perez"
+    ],
+    "overall": 94
+  }, {
+    "id": 2,
+    "status": "top",
+    "name": "Ferrari",
+    "drivers": [
+      "Charles Leclerc",
+      "Carlos Sainz"
+    ],
+    "overall": 92
+  }, {
+    "id": 3,
+    "status": "top",
+    "name": "McLaren",
+    "drivers": [
+      "Lando Norris",
+      "Oscar Piastri"
+    ],
+    "overall": 89
+  }, {
+    "id": 4,
+    "status": "top",
+    "name": "Mercedes",
+    "drivers": [
+      "Lewis Hamilton",
+      "George Russell"
+    ],
+    "overall": 87
+  }, {
+    "id": 5,
+    "status": "top",
+    "name": "Aston Martin",
+    "drivers": [
+      "Fernando Alonso",
+      "Lance Stroll"
+    ],
+    "overall": 85
+  }, {
+    "id": 6,
+    "status": "mid",
+    "name": "Haas",
+    "drivers": [
+      "Nico Hulkenberg",
+      "Kevin Magnussen"
+    ],
+    "overall": 78
+  }, {
+    "id": 7,
+    "status": "mid",
+    "name": "VCARB",
+    "drivers": [
+      "Yuki Tsunoda",
+      "Daniel Ricciardo"
+    ],
+    "overall": 75
+  }, {
+    "id": 8,
+    "status": "mid",
+    "name": "Sauber",
+    "drivers": [
+      "Valtteri Bottas",
+      "Zhou Guanyu"
+    ],
+    "overall": 72
+  }, {
+    "id": 9,
+    "status": "bot",
+    "name": "Williams",
+    "drivers": [
+      "Alex Albon",
+      "Logan Sargeant"
+    ],
+    "overall": 68
+  }, {
+    "id": 10,
+    "status": "bot",
+    "name": "Alpine",
+    "drivers": [
+      "Esteban Ocon",
+      "Pierre Gasly"
+    ],
+    "overall": 60
+  }
+] 
+}
