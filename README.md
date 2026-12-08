@@ -27,15 +27,21 @@ Formula DIY heavily utilizes biased and non-biased randomizers, where each choic
 To get the program, clone the repository into your system.
 
 ```bash
-git clone https://github.com/acrymaricatari/Formula-1-Manager
+git clone https://github.com/acrymaricatari/Formula-DIY
 ```
 
 ## Usage
 
 To run the program, follow these commands:
 
+### Windows
 ```bash
-cd Formula-1-Manager
+cd Formula-DIY
+python formulaOneManager.py
+```
+### Mac/Linux
+```bash
+cd Formula-DIY
 python3 formulaOneManager.py
 ```
 
