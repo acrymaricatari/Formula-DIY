@@ -1,5 +1,5 @@
 # Formula DIY
-(Originally created in May 2024)
+(Created in May 2024)
 ## Features
 
 - Full simulation of the 2024 Formula One World Championship season
@@ -51,9 +51,10 @@ python3 formulaOneManager.py
 - [ ] Mid-race strategy
 - [ ] Driver transfers
 - [ ] Changing power supply manufacturers
+- [ ] Fix outstanding bugs; this project is more than 2 years old, and my programming approach has developed as time went on. Formula DIY has been uploaded to GitHub for archival purposes and to act as a trip down memory lane in my programming journey.
       
 ## Author
 
 Colin Sirait
-https://github.com/acrymaricatari
-https://www.linkedin.com/in/colinsirait/
+- https://github.com/acrymaricatari
+- https://www.linkedin.com/in/colinsirait/
